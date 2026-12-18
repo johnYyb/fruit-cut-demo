@@ -1,0 +1,21 @@
+# Godot
+.godot/
+.godot-local
+
+# Exported builds
+build/
+*.apk
+*.aab
+*.ipa
+*.pck
+
+# Signing credentials
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+
+# Local files
+.DS_Store
+*.tmp

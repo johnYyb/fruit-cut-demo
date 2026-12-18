@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="skin" cx=".3" cy=".27" r=".72">
+      <stop stop-color="#ff9370"/><stop offset=".55" stop-color="#ff3952"/><stop offset="1" stop-color="#dc1255"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#skin)" stroke="#b5274b" stroke-width="4" d="M80 29Q152 22 142 83C137 107 102 152 80 154C56 152 22 109 18 83Q9 22 80 29Z"/>
+  <path fill="#86db30" stroke="#258646" stroke-width="4" stroke-linejoin="round" d="M76 28L69 6L83 5L86 27Q100 9 126 16L104 33Q126 32 132 53Q103 54 92 44L79 66L64 44Q52 55 29 52Q34 34 56 32L35 14Q60 12 76 28Z"/>
+  <path fill="#43b64a" d="M39 48L73 33L79 48L88 33L123 49L91 42L79 60L64 42Z"/>
+  <path fill="#ffefc8" d="M29 77Q29 59 47 57Q55 60 47 70L37 84Q29 87 29 77"/>
+  <g fill="#ffdc69">
+    <ellipse cx="59" cy="78" rx="4" ry="7"/><ellipse cx="98" cy="73" rx="4" ry="7"/>
+    <ellipse cx="124" cy="69" rx="4" ry="7"/><ellipse cx="109" cy="98" rx="4" ry="7"/>
+    <ellipse cx="79" cy="96" rx="4" ry="7"/><ellipse cx="46" cy="99" rx="4" ry="7"/>
+    <ellipse cx="63" cy="118" rx="4" ry="7"/><ellipse cx="92" cy="122" rx="4" ry="7"/>
+  </g>
+</svg>

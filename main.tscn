@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+[ext_resource type="Texture2D" path="res://art/orchard.svg" id="2_sky"]
+[ext_resource type="Script" path="res://playfield.gd" id="3_field"]
+
+[node name="FruitCut" type="Node2D"]
+
+[node name="Orchard" type="TextureRect" parent="."]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("2_sky")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Playfield" type="Node2D" parent="."]
+script = ExtResource("3_field")
+
+[node name="UI" type="Node2D" parent="."]
+script = ExtResource("1_main")
