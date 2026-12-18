@@ -12,6 +12,7 @@ build/
 # Signing credentials
 export_credentials.cfg
 *.keystore
+!signing/test.keystore
 *.jks
 *.p12
 *.mobileprovision

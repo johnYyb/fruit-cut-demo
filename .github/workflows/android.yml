@@ -12,7 +12,7 @@ on:
         description: "构建类型"
         type: choice
         options: [debug, release]
-        default: debug
+        default: release
       version_name:
         description: "版本名（如 1.0.1），留空使用 export_presets.cfg 中的值"
         type: string
@@ -38,10 +38,12 @@ jobs:
           BUILD_REF: ${{ inputs.ref || github.ref_name }}
         run: |
           echo "Building ref: $BUILD_REF ($(git rev-parse --short HEAD))"
-          if [ ! -f export_presets.cfg ]; then
-            echo "::error::所选分支缺少 export_presets.cfg，请先把它合入该分支"
-            exit 1
-          fi
+          for f in export_presets.cfg signing/test.keystore; do
+            if [ ! -f "$f" ]; then
+              echo "::error::所选分支缺少 $f，请先把它合入该分支"
+              exit 1
+            fi
+          done
 
       - uses: actions/setup-java@v4
         with:
@@ -100,34 +102,17 @@ jobs:
           EOF
 
       - name: Prepare keystore
-        env:
-          BUILD_TYPE: ${{ steps.opts.outputs.build_type }}
-          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEYSTORE_ALIAS: ${{ secrets.ANDROID_KEYSTORE_ALIAS }}
-          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
-          keytool -genkeypair -keystore "$RUNNER_TEMP/debug.keystore" \
-            -storepass android -keypass android -alias androiddebugkey \
-            -keyalg RSA -keysize 2048 -validity 10000 \
-            -dname "CN=Android Debug,O=Android,C=US"
+          ks="$GITHUB_WORKSPACE/signing/test.keystore"
+          keytool -list -keystore "$ks" -storepass android -alias fruitcut >/dev/null
           {
-            echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$RUNNER_TEMP/debug.keystore"
-            echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey"
+            echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$ks"
+            echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=fruitcut"
             echo "GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_PATH=$ks"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_USER=fruitcut"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD=android"
           } >> "$GITHUB_ENV"
-
-          if [ "$BUILD_TYPE" = "release" ]; then
-            if [ -z "$KEYSTORE_BASE64" ]; then
-              echo "::error::release 构建需要配置 ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_ALIAS / ANDROID_KEYSTORE_PASSWORD secrets"
-              exit 1
-            fi
-            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
-            {
-              echo "GODOT_ANDROID_KEYSTORE_RELEASE_PATH=$RUNNER_TEMP/release.keystore"
-              echo "GODOT_ANDROID_KEYSTORE_RELEASE_USER=$KEYSTORE_ALIAS"
-              echo "GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD=$KEYSTORE_PASSWORD"
-            } >> "$GITHUB_ENV"
-          fi
 
       - name: Import project
         run: ~/godot/godot --headless --path . --import
@@ -140,6 +125,7 @@ jobs:
           mkdir -p build
           ~/godot/godot --headless --path . --export-"$BUILD_TYPE" "Android" "build/$APK"
           test -f "build/$APK"
+          ls -lh "build/$APK"
 
       - uses: actions/upload-artifact@v4
         with:
