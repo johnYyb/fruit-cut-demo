@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <defs>
+    <radialGradient id="skin" cx=".35" cy=".25" r=".72">
+      <stop stop-color="#ff9356"/><stop offset=".62" stop-color="#ff3946"/><stop offset="1" stop-color="#ce1850"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(216 216) scale(1.36) translate(-78 -80)">
+    <path fill="#5f452b" d="M76 44Q79 22 65 12Q64 5 77 5Q91 17 85 44"/>
+    <path fill="#70cf37" stroke="#267d44" stroke-width="4" d="M84 31Q96 1 127 10Q118 41 84 31Z"/>
+    <path fill="#308e43" d="M84 32L114 16L89 33"/>
+    <path fill="url(#skin)" stroke="#ad2343" stroke-width="4" d="M80 39C35 17 4 49 14 96Q32 165 80 146Q125 165 146 96C156 43 121 20 80 39Z"/>
+    <path fill="#ff8b69" d="M26 100Q47 147 76 137Q109 150 133 105Q119 147 82 143Q44 154 26 100"/>
+    <path fill="#bf2940" d="M53 39Q80 47 104 38Q87 58 53 39"/>
+    <path fill="#ffefd2" d="M26 72Q29 50 48 49Q62 50 51 61L36 77Q26 84 26 72"/>
+    <circle cx="30" cy="88" r="4" fill="#ffd6ae"/>
+    <g fill="#ffaf71"><circle cx="108" cy="108" r="3"/><circle cx="117" cy="100" r="2"/><circle cx="122" cy="111" r="2"/></g>
+  </g>
+</svg>
