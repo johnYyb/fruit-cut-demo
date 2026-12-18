@@ -9,8 +9,10 @@ do
         if [ -L "$engine" ]; then
             engine="$(realpath "$engine")"
         fi
-        if [ ! -d .godot/imported ]; then
+        if [ ! -d .godot/imported ] || [ ! -f .godot/art-imported ] ||
+            [ -n "$(find art -newer .godot/art-imported -print)" ]; then
             "$engine" --headless --path "$PWD" --import
+            touch .godot/art-imported
         fi
         exec "$engine" --path "$PWD" "$@"
     fi

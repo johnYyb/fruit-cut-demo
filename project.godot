@@ -6,6 +6,7 @@ config_version=5
 config/name="果园快切"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 run/main_scene="res://main.tscn"
+run/max_fps.mobile=60
 config/icon="res://art/apple.svg"
 config/quit_on_go_back=false
 

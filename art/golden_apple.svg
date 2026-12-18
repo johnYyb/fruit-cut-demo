@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".48" y2="1">
+      <stop stop-color="#fffadd"/><stop offset=".28" stop-color="#ffee39"/>
+      <stop offset=".5" stop-color="#ffae08"/><stop offset=".64" stop-color="#ffe840"/>
+      <stop offset="1" stop-color="#f38103"/>
+    </linearGradient>
+  </defs>
+  <path stroke="#a65c08" stroke-width="4" fill="url(#gold)" d="M76 45Q80 21 63 11L75 6Q92 21 85 45M84 31Q96 1 130 8Q118 42 84 31Z"/>
+  <path fill="#c58007" d="M84 32L117 15L94 32Z"/>
+  <path fill="url(#gold)" stroke="#b56902" stroke-width="5" d="M80 39C35 17 4 49 14 96Q32 165 80 146Q125 165 146 96C156 43 121 20 80 39Z"/>
+  <path fill="#fff9a1" d="M26 100Q47 147 76 137Q109 150 133 105Q119 147 82 143Q44 154 26 100"/>
+  <path fill="#cb7706" d="M53 39Q80 47 104 38Q87 58 53 39"/>
+  <path fill="#fff" d="M26 72Q29 50 48 49Q62 50 51 61L36 77Q26 84 26 72"/>
+  <path fill="#fffde5" stroke="#dd7903" stroke-width="5" stroke-linejoin="round" d="M80 55L92 78L118 82L99 101L103 127L80 114L57 127L61 101L42 82L68 78Z"/>
+  <path fill="#fff" d="M124 39L129 53L142 58L129 62L124 76L119 62L106 58L119 53Z"/>
+</svg>

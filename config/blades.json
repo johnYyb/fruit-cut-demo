@@ -1,0 +1,6 @@
+[
+  {"id": 0, "name": "薄荷微风", "price": 0, "style": "plain", "color": "#08dcb7"},
+  {"id": 1, "name": "落樱花雨", "price": 50, "style": "blossom", "color": "#ff5aa8"},
+  {"id": 2, "name": "烈焰流星", "price": 120, "style": "flame", "color": "#ff6a16"},
+  {"id": 3, "name": "彩虹极光", "price": 240, "style": "rainbow", "color": "#ffffff"}
+]

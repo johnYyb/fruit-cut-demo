@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="pulp">
+      <stop stop-color="#feffbc"/><stop offset=".54" stop-color="#b9e62c"/><stop offset="1" stop-color="#72bc30"/>
+    </radialGradient>
+  </defs>
+  <g transform="rotate(26 80 80)">
+    <rect x="18" y="13" width="124" height="138" rx="62" fill="#ae6d36" stroke="#703e29" stroke-width="4"/>
+    <path d="M33 117L37 127M47 129L52 136M112 130L106 138M123 111L119 121M76 136L78 143" stroke="#df9a48" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="80" cy="71" rx="59" ry="57" fill="url(#pulp)" stroke="#dbaf63" stroke-width="5"/>
+    <path d="M80 20V122M29 71H131M44 35L116 107M44 107L116 35M60 24L100 118M60 118L100 24M33 51L127 91M33 91L127 51" stroke="#e1f66c" stroke-width="4"/>
+    <ellipse cx="80" cy="71" rx="20" ry="24" fill="#fffed0"/>
+    <path d="M80 34V40M80 102V108M43 71H49M111 71H117M54 45L58 49M102 93L106 97M54 97L58 93M102 49L106 45M66 38L68 43M92 99L94 104M66 104L68 99M92 43L94 38M47 57L52 59M108 83L113 85M47 85L52 83M108 59L113 57" stroke="#423326" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

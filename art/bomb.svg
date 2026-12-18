@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="shell" cx=".31" cy=".22" r=".79">
+      <stop stop-color="#67748c"/><stop offset=".56" stop-color="#30374e"/><stop offset="1" stop-color="#151628"/>
+    </radialGradient>
+  </defs>
+  <path d="M82 31Q90 2 119 20" fill="none" stroke="#853d26" stroke-width="10"/>
+  <path d="M82 31Q90 2 119 20" fill="none" stroke="#ffcb65" stroke-width="5"/>
+  <path fill="#ff7621" d="M119 10L126 0L128 12L143 8L135 20L149 26L133 29L135 43L123 33L113 42L114 29L99 25L111 18L104 5Z"/>
+  <circle cx="123" cy="22" r="10" fill="#fff176"/>
+  <rect x="62" y="20" width="36" height="28" rx="6" fill="#58617a" stroke="#171b30" stroke-width="5"/>
+  <circle cx="80" cy="92" r="62" fill="url(#shell)" stroke="#111529" stroke-width="5"/>
+  <path d="M34 76Q41 54 62 49" fill="none" stroke="#b4c7df" stroke-linecap="round" stroke-width="9"/>
+  <circle cx="80" cy="94" r="34" fill="#f63643" stroke="#ff9141" stroke-width="4"/>
+  <path d="M80 74V97" stroke="#fff9cf" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="80" cy="114" r="6" fill="#fff9cf"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="skin" cx=".33" cy=".27" r=".73">
+      <stop stop-color="#e796ff"/><stop offset=".55" stop-color="#9d55ef"/><stop offset="1" stop-color="#5626b8"/>
+    </radialGradient>
+    <g id="grape">
+      <circle r="23" fill="url(#skin)" stroke="#53238f" stroke-width="3"/>
+      <ellipse cx="-8" cy="-9" rx="6" ry="4" fill="#f6e2ff" transform="rotate(-28 -8 -9)"/>
+    </g>
+  </defs>
+  <path fill="none" stroke="#5c8231" stroke-width="8" stroke-linecap="round" d="M80 57Q71 20 99 7"/>
+  <path fill="#7ed636" stroke="#248944" stroke-width="4" d="M76 36Q41 46 21 16L44 18L45 5Q69 7 76 36ZM86 30Q121 2 144 26Q129 44 86 30Z"/>
+  <use xlink:href="#grape" x="80" y="131"/>
+  <use xlink:href="#grape" x="57" y="104"/><use xlink:href="#grape" x="102" y="104"/>
+  <use xlink:href="#grape" x="39" y="78"/><use xlink:href="#grape" x="121" y="78"/>
+  <use xlink:href="#grape" x="60" y="50"/><use xlink:href="#grape" x="102" y="50"/>
+  <use xlink:href="#grape" x="79" y="82"/>
+</svg>

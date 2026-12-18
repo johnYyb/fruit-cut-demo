@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="skin" cx=".36" cy=".32" r=".72">
+      <stop stop-color="#ff90cd"/><stop offset=".6" stop-color="#ff2982"/><stop offset="1" stop-color="#c31263"/>
+    </radialGradient>
+    <linearGradient id="scale" x2="0" y2="1">
+      <stop stop-color="#5cbf35"/><stop offset=".41" stop-color="#d5f148"/><stop offset=".76" stop-color="#ff8284"/><stop offset="1" stop-color="#ff427f"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#skin)" stroke="#b6195a" stroke-width="4" d="M79 28C117 24 142 73 139 104C134 166 30 176 20 104C14 61 48 26 79 28Z"/>
+  <g fill="url(#scale)" stroke="#d73569" stroke-width="3" stroke-linejoin="round">
+    <path d="M80 59Q48 49 39 13L68 26L81 3L94 26L123 10Q113 44 80 59Z"/>
+    <path d="M46 87Q10 84 6 43Q26 63 42 60ZM114 87Q150 84 154 43Q134 63 118 60Z"/>
+    <path d="M81 103Q52 99 66 66L82 81L98 65Q107 93 81 103Z"/>
+    <path d="M54 128Q17 135 8 94L44 106ZM106 128Q143 135 152 94L116 106Z"/>
+    <path d="M79 150Q56 139 67 116L81 129L95 116Q101 138 79 150Z"/>
+  </g>
+  <path d="M48 58L55 50M47 68L48 67" stroke="#ffd4e2" stroke-width="7" stroke-linecap="round"/>
+</svg>

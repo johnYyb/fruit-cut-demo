@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="pulp">
+      <stop stop-color="#fffed5"/><stop offset=".62" stop-color="#ffea37"/><stop offset="1" stop-color="#e8d21b"/>
+    </radialGradient>
+  </defs>
+  <path fill="#8abc24" stroke="#50831c" stroke-width="4" d="M68 28Q79 7 95 26L113 55L149 60Q163 67 149 87L123 111L128 144Q128 159 105 147L76 131L41 147Q28 151 28 131L38 102L13 67Q13 51 31 51Z"/>
+  <path fill="url(#pulp)" stroke="#a0ad18" stroke-width="4" d="M65 17Q74 0 84 18L102 47L139 51Q154 54 141 68L114 91L119 127Q119 141 105 134L75 117L43 134Q29 140 31 126L36 90L10 67Q0 55 13 52L49 47Z"/>
+  <path fill="#fffcc0" d="M75 18L82 66L136 58L87 83L111 127L74 94L39 126L62 82L16 58L68 66Z"/>
+  <path d="M75 58V64M55 73L60 75M89 75L94 73M65 92L68 87M82 87L85 92" stroke="#b87621" stroke-width="5" stroke-linecap="round"/>
+</svg>
